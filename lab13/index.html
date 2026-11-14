@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>МультКіно - Мультфільми онлайн</title>
+  <link rel="stylesheet" href="dist/css/style.min.css">
+</head>
+<body>
+
+  
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">🎬 МультКіно</a>
+      <div class="header__search">
+        <input type="text" id="search-input" placeholder="Пошук мультфільмів...">
+        <button id="search-btn">🔍</button>
+      </div>
+    </div>
+  </header>
+
+  
+  <nav class="nav" aria-label="Головна навігація">
+    <div class="nav__inner">
+      <ul class="nav__list">
+        <li class="nav__item">
+          <a href="#" class="nav__link nav__link--active">🏠 Головна</a>
+        </li>
+        <li class="nav__item">
+          <a href="#new" class="nav__link">🔥 Новинки</a>
+        </li>
+        <li class="nav__item">
+          <a href="#cartoons" class="nav__link">🎨 Мультфільми</a>
+        </li>
+        <li class="nav__item">
+          <a href="#series" class="nav__link">📺 Серіали</a>
+        </li>
+        <li class="nav__item">
+          <a href="#top" class="nav__link">⭐ Топ</a>
+        </li>
+        <li class="nav__item">
+          <a href="#family" class="nav__link">👨‍👩‍👧 Сімейні</a>
+        </li>
+        <li class="nav__item">
+          <a href="#classic" class="nav__link">🏆 Класика</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  
+  <main class="main">
+
+    
+    <div class="promo-blocks">
+      <div class="promo-block">
+        <div class="promo-block__icon">🎬</div>
+        <a href="#new" class="promo-block__link">Нові надходження</a>
+        <p class="promo-block__desc">Щотижневі оновлення - найсвіжіші мультфільми першими</p>
+      </div>
+      <div class="promo-block">
+        <div class="promo-block__icon">👨‍👩‍👧</div>
+        <a href="#family" class="promo-block__link">Сімейний перегляд</a>
+        <p class="promo-block__desc">Мультфільми для всієї родини у вечірній час</p>
+      </div>
+      <div class="promo-block">
+        <div class="promo-block__icon">⭐</div>
+        <a href="#top" class="promo-block__link">Топ тижня</a>
+        <p class="promo-block__desc">Найпопулярніші мультфільми за останні 7 днів</p>
+      </div>
+      <div class="promo-block">
+        <div class="promo-block__icon">🏆</div>
+        <a href="#classic" class="promo-block__link">Золота класика</a>
+        <p class="promo-block__desc">Перевірені часом шедеври мультиплікації</p>
+      </div>
+    </div>
+
+    
+    <section class="section" id="new">
+      <div class="section__header">
+        <h2 class="section__title">🔥 <span>Новинки</span> цього місяця</h2>
+        <a href="#" class="section__more">Всі новинки →</a>
+      </div>
+      <div class="cards-grid">
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/1a1a2e/e50914?text=🎭" alt="Елементальне">
+            <span class="card__badge">NEW</span>
+            <span class="card__rating">⭐ 7.4</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Елементальне</a>
+            <p class="card__meta">Pixar · 2023</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/0d1b2a/e50914?text=🌊" alt="Монстр в океані">
+            <span class="card__badge">NEW</span>
+            <span class="card__rating">⭐ 7.1</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Монстр в океані</a>
+            <p class="card__meta">Netflix · 2024</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/14213d/e50914?text=🕷️" alt="Людина-павук">
+            <span class="card__badge">HOT</span>
+            <span class="card__rating">⭐ 9.0</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Людина-Павук: Крізь Всесвіт</a>
+            <p class="card__meta">Sony · 2023</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/240046/e50914?text=🤖" alt="Роботи">
+            <span class="card__badge">NEW</span>
+            <span class="card__rating">⭐ 7.8</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Дикий робот</a>
+            <p class="card__meta">DreamWorks · 2024</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/1b4332/e50914?text=🌳" alt="Лісова казка">
+            <span class="card__rating">⭐ 7.6</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Лісова казка: Нова пригода</a>
+            <p class="card__meta">Disney · 2024</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/370617/e50914?text=🐉" alt="Дракон">
+            <span class="card__badge">4K</span>
+            <span class="card__rating">⭐ 8.2</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Як приборкати дракона 4</a>
+            <p class="card__meta">DreamWorks · 2025</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section class="section" id="top">
+      <div class="section__header">
+        <h2 class="section__title">⭐ <span>Топ</span> мультфільмів всіх часів</h2>
+        <a href="#" class="section__more">Повний рейтинг →</a>
+      </div>
+      <div class="cards-grid">
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/212529/f5c518?text=1" alt="Влитий">
+            <span class="card__badge">ТОП 1</span>
+            <span class="card__rating">⭐ 9.3</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Спіритед Евей</a>
+            <p class="card__meta">Studio Ghibli · 2001</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/212529/f5c518?text=2" alt="ВАЛЛ·І">
+            <span class="card__badge">ТОП 2</span>
+            <span class="card__rating">⭐ 8.4</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">ВАЛЛ·І</a>
+            <p class="card__meta">Pixar · 2008</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/212529/f5c518?text=3" alt="Вгору">
+            <span class="card__badge">ТОП 3</span>
+            <span class="card__rating">⭐ 8.3</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Вгору</a>
+            <p class="card__meta">Pixar · 2009</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/212529/f5c518?text=4" alt="Король Лев">
+            <span class="card__badge">ТОП 4</span>
+            <span class="card__rating">⭐ 8.5</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Король Лев</a>
+            <p class="card__meta">Disney · 1994</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/212529/f5c518?text=5" alt="Шрек">
+            <span class="card__badge">ТОП 5</span>
+            <span class="card__rating">⭐ 7.9</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Шрек</a>
+            <p class="card__meta">DreamWorks · 2001</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/212529/f5c518?text=6" alt="Головоломка">
+            <span class="card__badge">ТОП 6</span>
+            <span class="card__rating">⭐ 8.2</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Головоломка</a>
+            <p class="card__meta">Pixar · 2015</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section class="section" id="classic">
+      <div class="section__header">
+        <h2 class="section__title">🏆 <span>Золота</span> класика</h2>
+        <a href="#" class="section__more">Вся класика →</a>
+      </div>
+      <div class="cards-grid">
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/3d405b/e50914?text=🌊" alt="Русалонька">
+            <span class="card__rating">⭐ 7.6</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Русалонька</a>
+            <p class="card__meta">Disney · 1989</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/3d405b/e50914?text=🕌" alt="Аладдін">
+            <span class="card__rating">⭐ 8.0</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Аладдін</a>
+            <p class="card__meta">Disney · 1992</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/3d405b/e50914?text=🐘" alt="Дамбо">
+            <span class="card__rating">⭐ 7.3</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Дамбо</a>
+            <p class="card__meta">Disney · 1941</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/3d405b/e50914?text=🎀" alt="Красуня">
+            <span class="card__rating">⭐ 8.0</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Красуня і Чудовисько</a>
+            <p class="card__meta">Disney · 1991</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/3d405b/e50914?text=🤠" alt="Муха-цокотуха">
+            <span class="card__rating">⭐ 7.5</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Муха-Цокотуха</a>
+            <p class="card__meta">Союзмультфільм · 1960</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__poster">
+            <img src="https://placehold.co/180x270/3d405b/e50914?text=🐺" alt="Маша">
+            <span class="card__rating">⭐ 8.1</span>
+          </div>
+          <div class="card__info">
+            <a href="#" class="card__title">Маша і Ведмідь</a>
+            <p class="card__meta">Анімакорд · 2009</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__links">
+        <a href="#">Про нас</a>
+        <a href="#">Контакти</a>
+        <a href="#">Умови використання</a>
+        <a href="#">Політика конфіденційності</a>
+        <a href="#">Допомога</a>
+      </div>
+      <p class="footer__text">
+        Лабораторна робота №13 | Собко Ігор Олександрович, гр. 301-ТН | &copy; 2026 МультКіно
+      </p>
+    </div>
+  </footer>
+
+  <script src="dist/js/main.min.js"></script>
+
+</body>
+</html>
