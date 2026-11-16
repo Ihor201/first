@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаб. 15 — JavaScript: цикли та умови</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #1e1e2e;
+      color: #cdd6f4;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      text-align: center;
+      color: #cba6f7;
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #6c7086;
+      font-size: 13px;
+      margin-bottom: 30px;
+    }
+
+    .task {
+      background: #313244;
+      border: 1px solid #45475a;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      max-width: 860px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .task-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .task-num {
+      background: #cba6f7;
+      color: #1e1e2e;
+      font-weight: 900;
+      font-size: 15px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .task-desc {
+      color: #cdd6f4;
+      font-size: 14px;
+    }
+
+    .task-desc strong { color: #89b4fa; }
+    .task-desc code {
+      font-family: 'Courier New', monospace;
+      background: #45475a;
+      padding: 1px 5px;
+      border-radius: 3px;
+      color: #f38ba8;
+      font-size: 13px;
+    }
+
+    .btn-run {
+      background: #cba6f7;
+      color: #1e1e2e;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 12px;
+      transition: background 0.15s;
+    }
+
+    .btn-run:hover { background: #b4a0e5; }
+
+    .output {
+      margin-top: 12px;
+      background: #1e1e2e;
+      border: 1px solid #45475a;
+      border-radius: 6px;
+      padding: 12px 16px;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+      color: #a6e3a1;
+      white-space: pre-wrap;
+      max-height: 260px;
+      overflow-y: auto;
+      display: none;
+    }
+
+    .output.visible { display: block; }
+
+    .output-label {
+      font-size: 11px;
+      color: #6c7086;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .hint {
+      font-size: 12px;
+      color: #6c7086;
+      margin-top: 6px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Лабораторна робота №15</h1>
+<p class="subtitle">JavaScript: умовні конструкції та цикли | Собко Ігор Олександрович, гр. 301-ТН</p>
+
+<div class="task">
+  <div class="task-header">
+    <div class="task-num">1</div>
+    <div class="task-desc">
+      За допомогою циклу <strong><code>while</code></strong> вивести всі
+      прості числа в проміжку від <strong>0 до 100</strong>.
+    </div>
+  </div>
+  <button class="btn-run" onclick="runTask1()">▶ Виконати</button>
+  <div class="output" id="out1">
+    <div class="output-label">Вивід у консоль:</div>
+    <span id="res1"></span>
+  </div>
+</div>
+
+<div class="task">
+  <div class="task-header">
+    <div class="task-num">2</div>
+    <div class="task-desc">
+      За допомогою циклу <strong><code>do...while</code></strong> написати
+      функцію для виведення чисел від 0 до 10. Вивід повинен бути таким:<br>
+      <code>0 — це нуль</code> &nbsp; <code>1 — непарне число</code> &nbsp;
+      <code>2 — парне число</code> &nbsp; ... &nbsp; <code>10 — парне число</code>
+    </div>
+  </div>
+  <button class="btn-run" onclick="runTask2()">▶ Виконати</button>
+  <div class="output" id="out2">
+    <div class="output-label">Вивід у консоль:</div>
+    <span id="res2"></span>
+  </div>
+</div>
+
+<div class="task">
+  <div class="task-header">
+    <div class="task-num">3</div>
+    <div class="task-desc">
+      Дано число <code>num = 10000</code>. Ділити його на 2 стільки разів,
+      поки результат не стане менше 50. Порахувати кількість ітерацій
+      та записати в змінну <code>counter</code>. Результат записати в змінну
+      <code>result</code>. Значення <code>result</code> і <code>counter</code>
+      вивести в консоль.
+    </div>
+  </div>
+  <button class="btn-run" onclick="runTask3()">▶ Виконати</button>
+  <div class="output" id="out3">
+    <div class="output-label">Вивід у консоль:</div>
+    <span id="res3"></span>
+  </div>
+</div>
+
+<div class="task">
+  <div class="task-header">
+    <div class="task-num">4</div>
+    <div class="task-desc">
+      Задана змінна <code>month</code> (1–12), що відповідає місяцю.
+      Визначити, яку пору року відповідає цей місяць (зима, літо,
+      весна, осінь). Число з діапазону отримати з допомогою
+      <code>prompt</code>, результат виводити в модальному вікні <code>alert</code>.
+    </div>
+  </div>
+  <p class="hint">Натискання відкриє вікно prompt → потім alert з результатом</p>
+  <button class="btn-run" onclick="runTask4()">▶ Виконати (prompt)</button>
+  <div class="output" id="out4">
+    <div class="output-label">Вивід у консоль:</div>
+    <span id="res4"></span>
+  </div>
+</div>
+
+<div class="task">
+  <div class="task-header">
+    <div class="task-num">5</div>
+    <div class="task-desc">
+      Задати температуру в градусах за Цельсієм. Вивести в
+      <code>alert</code> відповідну температуру за Фаренгейтом.<br>
+      Підказка: Tf = (9/5) × Tc + 32, де Tf — температура за
+      Фаренгейтом, Tc — температура за Цельсієм.
+    </div>
+  </div>
+  <p class="hint">Натискання відкриє вікно prompt → потім alert з результатом</p>
+  <button class="btn-run" onclick="runTask5()">▶ Виконати (prompt)</button>
+  <div class="output" id="out5">
+    <div class="output-label">Вивід у консоль:</div>
+    <span id="res5"></span>
+  </div>
+</div>
+
+<div class="task">
+  <div class="task-header">
+    <div class="task-num">6</div>
+    <div class="task-desc">
+      Отримати з модального вікна <code>prompt</code> число від 1 до 7,
+      та вивести в <code>alert</code> день тижня, якому відповідає задане число.
+    </div>
+  </div>
+  <p class="hint">Натискання відкриє вікно prompt → потім alert з результатом</p>
+  <button class="btn-run" onclick="runTask6()">▶ Виконати (prompt)</button>
+  <div class="output" id="out6">
+    <div class="output-label">Вивід у консоль:</div>
+    <span id="res6"></span>
+  </div>
+</div>
+
+<script>
+  /* ---- Допоміжна функція: вивести результат у блок ---- */
+  function showOutput(id, text) {
+    const out = document.getElementById('out' + id);
+    document.getElementById('res' + id).textContent = text;
+    out.classList.add('visible');
+  }
+
+  /* ================================================================
+     ЗАВДАННЯ 1: while — прості числа від 0 до 100
+     ================================================================ */
+  function isPrime(n) {
+    if (n < 2) return false;
+    let i = 2;
+    while (i <= Math.sqrt(n)) {
+      if (n % i === 0) return false;
+      i++;
+    }
+    return true;
+  }
+
+  function runTask1() {
+    let primes = [];
+    let i = 0;
+    while (i <= 100) {
+      if (isPrime(i)) primes.push(i);
+      i++;
+    }
+    const result = 'Прості числа від 0 до 100:\n' + primes.join(', ');
+    console.log(result);
+    showOutput(1, result);
+  }
+
+  /* ================================================================
+     ЗАВДАННЯ 2: do...while — числа 0–10 з мітками
+     ================================================================ */
+  function labelNumber(num) {
+    if (num === 0) return num + ' — це нуль';
+    return num + (num % 2 === 0 ? ' — парне число' : ' — непарне число');
+  }
+
+  function runTask2() {
+    let lines = [];
+    let n = 0;
+    do {
+      let line = labelNumber(n);
+      lines.push(line);
+      console.log(line);
+      n++;
+    } while (n <= 10);
+    showOutput(2, lines.join('\n'));
+  }
+
+  /* ================================================================
+     ЗАВДАННЯ 3: num = 10000, ділити на 2 поки >= 50
+     ================================================================ */
+  function runTask3() {
+    let num = 10000;
+    let result = num;
+    let counter = 0;
+
+    while (result >= 50) {
+      result = result / 2;
+      counter++;
+    }
+
+    const output =
+      'num     = ' + num + '\n' +
+      'result  = ' + result + '\n' +
+      'counter = ' + counter;
+
+    console.log('result =',  result);
+    console.log('counter =', counter);
+    showOutput(3, output);
+  }
+
+  /* ================================================================
+     ЗАВДАННЯ 4: місяць → пора року
+     ================================================================ */
+  function getSeason(month) {
+    switch (month) {
+      case 12: case 1: case 2: return 'Зима ❄️';
+      case 3:  case 4: case 5: return 'Весна 🌸';
+      case 6:  case 7: case 8: return 'Літо ☀️';
+      case 9:  case 10: case 11: return 'Осінь 🍂';
+      default: return null;
+    }
+  }
+
+  function runTask4() {
+    let input = prompt('Введіть номер місяця (1 – 12):');
+    if (input === null) return;
+
+    let month = parseInt(input);
+    let season = getSeason(month);
+
+    if (!season) {
+      alert('Невірний номер місяця! Введіть число від 1 до 12.');
+      return;
+    }
+
+    alert('Місяць ' + month + ' — ' + season);
+    console.log('month =', month, '| season =', season);
+    showOutput(4, 'month  = ' + month + '\nseason = ' + season);
+  }
+
+  /* ================================================================
+     ЗАВДАННЯ 5: Цельсій → Фаренгейт
+     Формула: Tf = (9/5) * Tc + 32
+     ================================================================ */
+  function runTask5() {
+    let input = prompt('Введіть температуру за Цельсієм:');
+    if (input === null) return;
+
+    let tc = parseFloat(input);
+    if (isNaN(tc)) {
+      alert('Введіть числове значення!');
+      return;
+    }
+
+    let tf = (9 / 5) * tc + 32;
+    tf = Math.round(tf * 100) / 100;
+
+    alert(tc + '°C = ' + tf + '°F');
+    console.log('Tc =', tc, '| Tf =', tf);
+    showOutput(5, 'Tc = ' + tc + '°C\nTf = ' + tf + '°F\nФормула: Tf = (9/5) × Tc + 32');
+  }
+
+  /* ================================================================
+     ЗАВДАННЯ 6: число 1–7 → день тижня
+     ================================================================ */
+  function runTask6() {
+    let input = prompt('Введіть число від 1 до 7:');
+    if (input === null) return;
+
+    let dayNum = parseInt(input);
+    const days = [
+      '', 'Понеділок', 'Вівторок', 'Середа',
+      'Четвер', "П'ятниця", 'Субота', 'Неділя'
+    ];
+
+    if (isNaN(dayNum) || dayNum < 1 || dayNum > 7) {
+      alert('Невірне число! Введіть від 1 до 7.');
+      return;
+    }
+
+    let dayName = days[dayNum];
+    alert('День тижня № ' + dayNum + ': ' + dayName);
+    console.log('dayNum =', dayNum, '| day =', dayName);
+    showOutput(6, 'dayNum = ' + dayNum + '\nday    = ' + dayName);
+  }
+</script>
+
+</body>
+</html>
