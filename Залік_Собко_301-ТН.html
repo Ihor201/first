@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Залік - Собко Ігор 301-ТН</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+}
+
+.sh {
+  background: #4a7cb5;
+  color: #fff;
+  padding: 28px 20px;
+  text-align: center;
+  border-bottom: 2px solid #2d5e9e;
+}
+.sh h1 { margin: 0 0 5px; font-size: 1.3rem; }
+.sh p  { margin: 0; font-size: 0.88rem; opacity: .85; }
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+  gap: 16px;
+  padding: 24px 20px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 18px 16px;
+  text-decoration: none;
+  color: #222;
+  display: block;
+}
+.card:hover {
+  border-color: #4a7cb5;
+  box-shadow: 0 2px 10px rgba(0,0,0,.1);
+  color: #222;
+  text-decoration: none;
+}
+.card h2 { font-size: .92rem; margin: 7px 0 5px; color: #2d5e9e; }
+.card p  { font-size: .8rem; color: #555; margin: 0; }
+
+.num {
+  display: inline-block;
+  background: #4a7cb5;
+  color: #fff;
+  font-size: .7rem;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.tg {
+  display: inline-block;
+  font-size: .7rem;
+  padding: 2px 7px;
+  border-radius: 10px;
+  margin: 4px 2px 0 0;
+  font-weight: bold;
+}
+.tf { background:#dceefb; color:#1a4f78; }
+.tg2{ background:#d6f0e0; color:#1b5e34; }
+.tb { background:#fde8d8; color:#8c3010; }
+.ti { background:#f3ecfb; color:#5a2d8a; }
+
+footer {
+  text-align: center;
+  padding: 16px;
+  color: #888;
+  font-size: .76rem;
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+}
+</style>
+</head>
+<body>
+
+<div class="sh">
+  <h1>Веб-програмування та Веб-дизайн</h1>
+  <p>Собко Ігор | 301-ТН | Диференційований залік</p>
+</div>
+
+<div class="list">
+
+  <a class="card" href="task1.html">
+    <span class="num">№1</span>
+    <h2>Flexbox - адаптивна сторінка</h2>
+    <div><span class="tg tf">Flexbox</span><span class="tg tf">@media</span></div>
+    <p>Брейкпоінт: &lt;1200px / ≥1200px</p>
+  </a>
+
+  <a class="card" href="task2.html">
+    <span class="num">№2</span>
+    <h2>CSS Grid - 5 зон</h2>
+    <div><span class="tg tg2">Grid</span><span class="tg tg2">@media</span></div>
+    <p>Брейкпоінт: &lt;768px / ≥768px</p>
+  </a>
+
+  <a class="card" href="task3.html">
+    <span class="num">№3</span>
+    <h2>Bootstrap 4 - три колонки</h2>
+    <div><span class="tg tb">Bootstrap 4</span></div>
+    <p>Брейкпоінт: &lt;576px / ≥576px</p>
+  </a>
+
+  <a class="card" href="task4.html">
+    <span class="num">№4</span>
+    <h2>Bootstrap 4 + @media</h2>
+    <div><span class="tg tb">Bootstrap 4</span><span class="tg tf">@media</span></div>
+    <p>Брейкпоінт: &lt;520px / ≥520px</p>
+  </a>
+
+  <a class="card" href="task5.html">
+    <span class="num">№5</span>
+    <h2>CSS Grid - асиметрія</h2>
+    <div><span class="tg tg2">Grid</span><span class="tg tg2">@media</span></div>
+    <p>Брейкпоінт: &lt;768px / ≥768px</p>
+  </a>
+
+  <a class="card" href="task6.html">
+    <span class="num">№6</span>
+    <h2>Bootstrap - 3 колонки ≥1200px</h2>
+    <div><span class="tg tb">Bootstrap</span><span class="tg tf">@media</span></div>
+    <p>Мобільна / ≥1200px</p>
+  </a>
+
+  <a class="card" href="task7.html">
+    <span class="num">№7</span>
+    <h2>Bootstrap - з двочастинним підвалом</h2>
+    <div><span class="tg tb">Bootstrap</span><span class="tg tf">@media</span></div>
+    <p>Мобільна / ≥1200px</p>
+  </a>
+
+  <a class="card" href="task8.html">
+    <span class="num">№8</span>
+    <h2>Bootstrap - Планшет та ПК</h2>
+    <div><span class="tg tb">Bootstrap</span></div>
+    <p>Планшет (md) / ПК (lg)</p>
+  </a>
+
+  <a class="card" href="task9.html">
+    <span class="num">№9</span>
+    <h2>Flexbox - вибір за ID</h2>
+    <div><span class="tg tf">Flexbox</span><span class="tg ti">ID</span><span class="tg tf">@media</span></div>
+    <p>Планшет / ПК</p>
+  </a>
+
+</div>
+
+<footer>Веб-програмування та Веб-дизайн - Диференційований залік - Собко Ігор 301-ТН</footer>
+
+</body>
+</html>
