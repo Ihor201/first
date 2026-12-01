@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Практична 2 - Grid | Собко 301-ТН</title>
+<style>
+/* Автор: Собко І.Г., 301-ТН */
+
+body { margin: 0; font-family: Arial, sans-serif; }
+
+.grid-wrap {
+  display: grid;
+  grid-template-areas:
+    "top  top  top"
+    "liva vmist prava"
+    "niz  niz  niz";
+  grid-template-columns: 190px 1fr 190px;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+.top   { grid-area: top;   background: #3e7b7e; color: #fff; padding: 26px; text-align: center; border: 1px solid #ccc; font-weight: bold; }
+.liva  { grid-area: liva;  background: #7a4f3a; color: #fff; padding: 20px 14px; border: 1px solid #ccc; font-weight: bold; text-align: center; }
+.vmist { grid-area: vmist; background: #3a7a4f; color: #fff; padding: 20px; border: 1px solid #ccc; font-weight: bold; text-align: center; }
+.prava { grid-area: prava; background: #6a3a7a; color: #fff; padding: 20px 14px; border: 1px solid #ccc; font-weight: bold; text-align: center; }
+.niz   { grid-area: niz;   background: #4a4a6e; color: #fff; padding: 20px; text-align: center; border: 1px solid #ccc; font-weight: bold; }
+
+@media (max-width: 767px) {
+  .grid-wrap {
+    grid-template-areas:
+      "top"
+      "liva"
+      "vmist"
+      "prava"
+      "niz";
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+}
+</style>
+</head>
+<body>
+<div class="grid-wrap">
+  <div class="top">Шапка</div>
+  <div class="liva">Ліва колонка</div>
+  <div class="vmist">Вміст</div>
+  <div class="prava">Права колонка</div>
+  <div class="niz">Підвал</div>
+</div>
+</body>
+</html>
