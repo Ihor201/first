@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Практична 5 - CSS Grid | 301-ТН Собко</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.g {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 70px 1fr 1fr 60px;
+  grid-template-areas:
+    "sh sh"
+    "sb tp"
+    "sb bp"
+    "pv pv";
+  min-height: 100vh;
+}
+
+.sh { grid-area: sh; background: #4a7cb5; color: #fff; display: flex; align-items: center; justify-content: center; border: 1px solid #ccc; font-weight: bold; }
+.sb { grid-area: sb; background: #3a7a4f; color: #fff; display: flex; align-items: center; justify-content: center; border: 1px solid #ccc; font-weight: bold; }
+.tp { grid-area: tp; background: #7a4f3a; color: #fff; display: flex; align-items: center; justify-content: center; border: 1px solid #ccc; font-weight: bold; }
+.bp { grid-area: bp; background: #6a3a7a; color: #fff; display: flex; align-items: center; justify-content: center; border: 1px solid #ccc; font-weight: bold; }
+.pv { grid-area: pv; background: #4a4a6e; color: #fff; display: flex; align-items: center; justify-content: center; border: 1px solid #ccc; font-weight: bold; }
+
+@media (max-width: 767px) {
+  .g {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "sh"
+      "sb"
+      "tp"
+      "bp"
+      "pv";
+  }
+  .sh, .sb, .tp, .bp, .pv {
+    min-height: 80px;
+  }
+}
+</style>
+</head>
+<body>
+<div class="g">
+  <div class="sh">Шапка</div>
+  <div class="sb">Бокова<br>панель</div>
+  <div class="tp">Верх права</div>
+  <div class="bp">Низ права</div>
+  <div class="pv">Підвал</div>
+</div>
+</body>
+</html>
