@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<!-- Собко Ігор | 301-ТН -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Практична 1 - Собко І.</title>
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.header {
+  background: #4a7cb5;
+  color: #fff;
+  text-align: center;
+  padding: 25px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.cols {
+  display: flex;
+  flex: 1;
+}
+
+.col-l {
+  background: #5c9e4a;
+  color: #fff;
+  width: 200px;
+  padding: 20px 15px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+  text-align: center;
+}
+
+.col-m {
+  background: #d4921e;
+  color: #fff;
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+  text-align: center;
+}
+
+.col-r {
+  background: #b84e2e;
+  color: #fff;
+  width: 200px;
+  padding: 20px 15px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+  text-align: center;
+}
+
+.footer {
+  background: #5a4e8c;
+  color: #fff;
+  text-align: center;
+  padding: 22px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+}
+
+/* мобільна версія */
+@media (max-width: 1199px) {
+  .cols {
+    flex-direction: column;
+  }
+  .col-l, .col-r {
+    width: 100%;
+  }
+  .header { background: #2d5e9e; }
+  .col-l  { background: #3d7a2e; }
+  .col-m  { background: #b07010; }
+  .col-r  { background: #8c3010; }
+  .footer { background: #3d2e6a; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">Шапка</div>
+  <div class="cols">
+    <div class="col-l">Ліворуч</div>
+    <div class="col-m">Основний вміст</div>
+    <div class="col-r">Праворуч</div>
+  </div>
+  <div class="footer">Підвал</div>
+</div>
+</body>
+</html>
