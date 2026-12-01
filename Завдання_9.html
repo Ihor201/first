@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Практична 9 - Flexbox ID | Собко Ігор 301-ТН</title>
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  height: 100%;
+}
+
+/* вибір елементів за ID */
+
+#obal {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+#shapka {
+  background: #4a7cb5;
+  color: #fff;
+  text-align: center;
+  padding: 25px 20px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+#zmist {
+  display: flex;
+  flex: 1;
+}
+
+#lis {
+  background: #3a7a4f;
+  color: #fff;
+  width: 210px;
+  padding: 20px 15px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+  text-align: center;
+}
+
+#holov {
+  background: #d4921e;
+  color: #fff;
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+  text-align: center;
+}
+
+#prav {
+  background: #7a4f3a;
+  color: #fff;
+  width: 210px;
+  padding: 20px 15px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+  text-align: center;
+}
+
+#pidval {
+  background: #5a4e8c;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+}
+
+/* планшет */
+@media (max-width: 991px) {
+  #zmist { flex-wrap: wrap; }
+  #lis   { width: 100%; background: #1d4e37; }
+  #holov { flex: 0 0 60%; background: #a07c20; }
+  #prav  { flex: 0 0 40%; background: #5a3320; }
+  #shapka { background: #2d5e9e; }
+  #pidval { background: #3d2e6a; }
+}
+
+/* мобільний */
+@media (max-width: 575px) {
+  #zmist { flex-direction: column; }
+  #holov, #prav { flex: 0 0 auto; width: 100%; }
+}
+</style>
+</head>
+<body>
+<div id="obal">
+  <div id="shapka">Шапка</div>
+  <div id="zmist">
+    <div id="lis">Ліва панель</div>
+    <div id="holov">Головний вміст</div>
+    <div id="prav">Права панель</div>
+  </div>
+  <div id="pidval">Підвал</div>
+</div>
+</body>
+</html>
